@@ -27,9 +27,9 @@
         android:layout_width="match_parent"
         android:layout_height="52dp"
         android:layout_marginBottom="12dp"
-        android:background="@drawable/bg_field"
+        android:background="@drawable/bg_spinner"
         android:paddingStart="8dp"
-        android:paddingEnd="8dp" />
+        android:paddingEnd="40dp" />
 
     <TextView
         android:layout_width="wrap_content"
@@ -45,9 +45,9 @@
         android:layout_width="match_parent"
         android:layout_height="52dp"
         android:layout_marginBottom="12dp"
-        android:background="@drawable/bg_field"
+        android:background="@drawable/bg_spinner"
         android:paddingStart="8dp"
-        android:paddingEnd="8dp" />
+        android:paddingEnd="40dp" />
 
     <TextView
         android:layout_width="wrap_content"
