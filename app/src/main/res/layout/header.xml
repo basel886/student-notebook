@@ -21,7 +21,7 @@
         android:layout_height="match_parent"
         android:layout_toEndOf="@id/btnBack"
         android:ellipsize="end"
-        android:gravity="center_vertical"
+        android:gravity="center_vertical|start"
         android:maxLines="1"
         android:paddingEnd="16dp"
         android:textAlignment="viewStart"
