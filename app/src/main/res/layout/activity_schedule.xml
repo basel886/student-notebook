@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="rtl"
+    android:orientation="vertical">
+
+    <include
+        layout="@layout/header" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <GridView
+            android:id="@+id/gvLectures"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:horizontalSpacing="12dp"
+            android:numColumns="2"
+            android:padding="16dp"
+            android:verticalSpacing="12dp" />
+
+        <TextView
+            android:id="@+id/tvNoLectures"
+            style="@style/EmptyStyle"
+            android:layout_gravity="center"
+            android:text="@string/no_lectures" />
+
+    </FrameLayout>
+
+    <Button
+        style="@style/ButtonStyle"
+        android:id="@+id/btnAddLecture"
+        android:layout_margin="16dp"
+        android:text="@string/add_lecture" />
+
+</LinearLayout>

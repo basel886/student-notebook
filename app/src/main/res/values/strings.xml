@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دفتر الطالب</string>
+    <string name="slogan">موادك وعلاماتك وواجباتك في مكان واحد</string>
+    <string name="student">الطالب</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="major">التخصص</string>
+    <string name="password">كلمة المرور</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="login_hint">أدخل بياناتك للمتابعة</string>
+    <string name="register">إنشاء الحساب</string>
+    <string name="register_title">حساب جديد</string>
+    <string name="fill_all_fields">املأ جميع الحقول</string>
+    <string name="short_password">كلمة المرور 4 أحرف على الأقل</string>
+    <string name="wrong_login">اسم المستخدم أو كلمة المرور غير صحيحة</string>
+    <string name="home">الرئيسية</string>
+    <string name="subjects">موادي</string>
+    <string name="tasks">الواجبات</string>
+    <string name="profile">حسابي</string>
+    <string name="welcome">أهلاً %1$s</string>
+    <string name="general_average">المعدل العام</string>
+    <string name="subjects_count">المواد</string>
+    <string name="pending_count">واجبات متبقية</string>
+    <string name="upcoming">أقرب الواجبات</string>
+    <string name="no_upcoming">لا توجد واجبات متبقية</string>
+    <string name="schedule">الجدول الأسبوعي</string>
+    <string name="study_counter">عداد الدراسة</string>
+    <string name="add_subject">إضافة مادة</string>
+    <string name="edit_subject">تعديل المادة</string>
+    <string name="subject_name">اسم المادة</string>
+    <string name="teacher">اسم المدرس</string>
+    <string name="hours">عدد الساعات المعتمدة</string>
+    <string name="hours_value">الساعات: %1$d</string>
+    <string name="wrong_hours">عدد الساعات غير صحيح</string>
+    <string name="no_subjects">لم تضف أي مادة بعد</string>
+    <string name="no_average">لا توجد علامات</string>
+    <string name="grades">العلامات</string>
+    <string name="add_grade">إضافة علامة</string>
+    <string name="grade_title">اسم الامتحان أو النشاط</string>
+    <string name="score">العلامة</string>
+    <string name="max_score">من</string>
+    <string name="wrong_grade">العلامة غير صحيحة</string>
+    <string name="no_grades">لا توجد علامات لهذه المادة</string>
+    <string name="edit">تعديل</string>
+    <string name="delete">حذف</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="back">رجوع</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="not_saved">لم يتم الحفظ</string>
+    <string name="delete_subject">حذف المادة</string>
+    <string name="delete_subject_message">ستُحذف المادة مع علاماتها وواجباتها ومحاضراتها</string>
+    <string name="delete_grade">حذف العلامة</string>
+    <string name="delete_task">حذف الواجب</string>
+    <string name="delete_lecture">حذف المحاضرة</string>
+    <string name="add_task">إضافة واجب</string>
+    <string name="edit_task">تعديل الواجب</string>
+    <string name="task_title">عنوان الواجب</string>
+    <string name="choose_subject">المادة</string>
+    <string name="choose_date">اختر موعد التسليم</string>
+    <string name="no_tasks">لا توجد واجبات</string>
+    <string name="add_subject_first">أضف مادة أولاً</string>
+    <string name="add_lecture">إضافة محاضرة</string>
+    <string name="day">اليوم</string>
+    <string name="lecture_time">وقت المحاضرة</string>
+    <string name="room">القاعة</string>
+    <string name="no_lectures">لم تضف أي محاضرة بعد</string>
+    <string name="edit_profile">تعديل البيانات</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="sessions">جلسة دراسة</string>
+    <string name="sessions_value">جلسات الدراسة: %1$d</string>
+    <string name="add_session">أنهيت جلسة</string>
+    <string name="reset">تصفير</string>
+    <string name="study_counter_hint">%1$s، سجّل كل جلسة دراسة تنهيها</string>
+
+    <string-array name="days">
+        <item>السبت</item>
+        <item>الأحد</item>
+        <item>الإثنين</item>
+        <item>الثلاثاء</item>
+        <item>الأربعاء</item>
+        <item>الخميس</item>
+        <item>الجمعة</item>
+    </string-array>
+</resources>

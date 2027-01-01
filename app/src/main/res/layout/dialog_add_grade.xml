@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="rtl"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="24dp">
+
+    <TextView
+        style="@style/TitleStyle"
+        android:layout_marginBottom="16dp"
+        android:text="@string/add_grade" />
+
+    <EditText
+        style="@style/FieldStyle"
+        android:id="@+id/etGradeTitle"
+        android:hint="@string/grade_title"
+        android:inputType="text"
+        android:importantForAutofill="no" />
+
+    <EditText
+        style="@style/FieldStyle"
+        android:id="@+id/etGradeScore"
+        android:hint="@string/score"
+        android:inputType="numberDecimal"
+        android:importantForAutofill="no" />
+
+    <EditText
+        style="@style/FieldStyle"
+        android:id="@+id/etGradeMax"
+        android:hint="@string/max_score"
+        android:inputType="numberDecimal"
+        android:importantForAutofill="no" />
+
+    <Button
+        style="@style/ButtonStyle"
+        android:id="@+id/btnSaveGrade"
+        android:text="@string/save" />
+
+</LinearLayout>

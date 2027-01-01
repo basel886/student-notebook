@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="rtl"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="24dp">
+
+    <TextView
+        style="@style/TitleStyle"
+        android:layout_marginBottom="16dp"
+        android:text="@string/edit_profile" />
+
+    <EditText
+        style="@style/FieldStyle"
+        android:id="@+id/etProfileName"
+        android:hint="@string/username"
+        android:inputType="textPersonName"
+        android:importantForAutofill="no" />
+
+    <EditText
+        style="@style/FieldStyle"
+        android:id="@+id/etProfileMajor"
+        android:hint="@string/major"
+        android:inputType="text"
+        android:importantForAutofill="no" />
+
+    <Button
+        style="@style/ButtonStyle"
+        android:id="@+id/btnSaveProfile"
+        android:text="@string/save" />
+
+</LinearLayout>
